@@ -19,7 +19,7 @@ struct MenuBarView: View {
             Monitor.hotkeys = Parser.resolve(unresolvedHotkeys)
             monitorState.hotkeyCount = Monitor.hotkeys.count  // notify the view
         } label: {
-            Label("Relaod", systemImage: "arrow.clockwise")
+            Label("Reload", systemImage: "arrow.clockwise")
         }
         
         Divider()
